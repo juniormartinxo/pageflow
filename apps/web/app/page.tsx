@@ -1,7 +1,8 @@
-import Image from "next/image";
-import { Card } from "@repo/ui/card";
-import { Gradient } from "@repo/ui/gradient";
-import { TurborepoLogo } from "@repo/ui/turborepo-logo";
+import Image from "next/image"
+import { Card } from "@repo/ui/card"
+import { Gradient } from "@repo/ui/gradient"
+import { TurborepoLogo } from "@repo/ui/turborepo-logo"
+import Link from 'next/link'
 
 const LINKS = [
   {
@@ -25,7 +26,7 @@ const LINKS = [
     description:
       "Instantly deploy your Turborepo to a shareable URL with Vercel.",
   },
-];
+]
 
 export default function Page() {
   return (
@@ -36,7 +37,7 @@ export default function Page() {
           <code className="font-mono font-bold">web</code>
         </p>
         <div className="fixed bottom-0 left-0 flex items-end justify-center w-full h-48 lg:static lg:h-auto lg:w-auto">
-          <a
+          <Link
             className="flex gap-2 p-8 pointer-events-none place-items-center lg:pointer-events-auto lg:p-0"
             href="https://vercel.com?utm_source=create-turbo&utm_medium=basic&utm_campaign=create-turbo"
             rel="noopener noreferrer"
@@ -51,8 +52,12 @@ export default function Page() {
               src="/vercel.svg"
               width={100}
             />
-          </a>
+          </Link>
         </div>
+
+        <Card title="Macacos me mordam" href="https://vercel.com?utm_source=create-turbo&utm_medium=basic&utm_campaign=create-turbo">
+          Macacos me mordam 2x
+        </Card>
       </div>
 
       <div className="relative flex place-items-center ">
@@ -112,5 +117,5 @@ export default function Page() {
         ))}
       </div>
     </main>
-  );
+  )
 }
